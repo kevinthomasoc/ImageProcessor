@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(clang:*)",
+      "Bash(xcode-select:*)",
+      "Bash(xcrun --show-sdk-path:*)",
+      "Bash(clang++:*)",
+      "Bash(xcrun clang++:*)",
+      "Bash(./main)",
+      "Bash(source ~/.zshrc)",
+      "Bash(/usr/bin/clang++:*)",
+      "Bash(/Users/kevinthomas/Desktop/cpp/imageprocessor/main)",
+      "Bash(make clean:*)",
+      "Bash(make run:*)",
+      "Bash(find:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
